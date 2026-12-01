@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-08-27 13:43+0000\n"
+"POT-Creation-Date: 2026-12-01 11:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -222,6 +222,11 @@ msgstr ""
 msgid "Unintall profile Content-types for cs.publiccontracts. Public Contracs Product"
 msgstr ""
 
+#. Default: "Contract Information"
+#: ./views/contractview.pt:51
+msgid "contract_information"
+msgstr ""
+
 #: ./configure.zcml:27
 msgid "cs.publiccontracts"
 msgstr ""
@@ -230,73 +235,73 @@ msgstr ""
 msgid "cs.publiccontracts: Uninstall"
 msgstr ""
 
-#. Default: "Dates"
-#: ./views/contractview.pt:96
+#. Default: "Other Dates"
+#: ./views/contractview.pt:101
 msgid "dates"
 msgstr ""
 
-#: ./views/contractview.pt:75
+#: ./views/contractview.pt:71
 msgid "file_body"
 msgstr ""
 
-#: ./views/contractsfolderview.pt:43
+#: ./views/contractsfolderview.pt:57
 msgid "file_number"
 msgstr ""
 
 #. Default: "File number:"
-#: ./views/contractview.pt:20
+#: ./views/contractview.pt:23
 msgid "file_number_title"
 msgstr ""
 
-#: ./views/contractview.pt:80
+#: ./views/contractview.pt:76
 msgid "file_organization"
 msgstr ""
 
-#: ./views/contractsfolderview.pt:51
-#: ./views/contractview.pt:65
+#: ./views/contractsfolderview.pt:60
+#: ./views/contractview.pt:61
 msgid "file_procedure"
 msgstr ""
 
-#: ./views/contractsfolderview.pt:55
-#: ./views/contractview.pt:70
+#: ./views/contractsfolderview.pt:61
+#: ./views/contractview.pt:66
 msgid "file_processing"
 msgstr ""
 
-#: ./views/contractview.pt:85
+#: ./views/contractview.pt:81
 msgid "file_state"
 msgstr ""
 
-#: ./views/contractsfolderview.pt:47
-#: ./views/contractview.pt:60
+#: ./views/contractsfolderview.pt:59
+#: ./views/contractview.pt:56
 msgid "file_type"
 msgstr ""
 
 #. Default: "Files"
-#: ./views/contractview.pt:111
+#: ./views/contractview.pt:117
 msgid "files"
 msgstr ""
 
-#. Default: "Generic File"
-#: ./views/contractsfolderview.pt:15
+#. Default: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" fill=\"currentColor\" class=\"bi bi-download me-2\" viewbox=\"0 0 16 16\" style=\"vertical-align: text-bottom;\"> <path d=\"M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z\" /> <path d=\"M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z\" /> </svg> Generic File"
+#: ./views/contractsfolderview.pt:16
 msgid "generic-file-text"
 msgstr ""
 
 #: ./contract.py:94
-#: ./views/contractview.pt:90
+#: ./views/contractview.pt:89
 msgid "info"
 msgstr ""
 
-#: ./views/contractsfolderview.pt:61
-#: ./views/contractview.pt:40
+#: ./views/contractsfolderview.pt:63
+#: ./views/contractview.pt:35
 msgid "last_date"
 msgstr ""
 
-#: ./views/contractsfolderview.pt:59
-#: ./views/contractview.pt:32
+#: ./views/contractsfolderview.pt:62
+#: ./views/contractview.pt:30
 msgid "published_date"
 msgstr ""
 
 #. Default: "Title"
-#: ./views/contractsfolderview.pt:45
+#: ./views/contractsfolderview.pt:58
 msgid "title"
 msgstr ""
