@@ -17,14 +17,15 @@ from zope.interface import Interface
 from zope.schema.interfaces import IVocabularyFactory
 from plone import api
 
+
 class IDatesRowSchema(Interface):
     title = schema.TextLine(
-        title=_(u"Date title"),
-        description=_(u"Date title description"),
+        title=_("Date title"),
+        description=_("Date title description"),
         required=False,
     )
     day = schema.Datetime(
-        title=_(u"Day"),
+        title=_("Day"),
         required=False,
     )
 
@@ -36,71 +37,71 @@ class IContract(Interface):
 
     textindexer.searchable("file_number")
     file_number = schema.TextLine(
-        title=_(u"File Number"),
-        description=_(u"Contract file number"),
+        title=_("File Number"),
+        description=_("Contract file number"),
         required=True,
     )
 
     file_type = schema.Choice(
-        title=_(u"File Type"),
-        description=_(u"Contract Type"),
-        vocabulary=u"cs.publiccontracts.ContractTypesVocabulary",
+        title=_("File Type"),
+        description=_("Contract Type"),
+        vocabulary="cs.publiccontracts.ContractTypesVocabulary",
         required=False,
     )
 
     file_procedure = schema.Choice(
-        title=_(u"File Procedure"),
-        description=_(u"Contract Procedure"),
-        vocabulary=u"cs.publiccontracts.ContractProceduresVocabulary",
+        title=_("File Procedure"),
+        description=_("Contract Procedure"),
+        vocabulary="cs.publiccontracts.ContractProceduresVocabulary",
         required=False,
     )
 
     file_processing = schema.Choice(
-        title=_(u"File Processing"),
-        description=_(u"Contract Processing"),
-        vocabulary=u"cs.publiccontracts.ContractProcessingsVocabulary",
+        title=_("File Processing"),
+        description=_("Contract Processing"),
+        vocabulary="cs.publiccontracts.ContractProcessingsVocabulary",
         required=False,
     )
 
     file_organization = schema.Choice(
-        title=_(u"File organization"),
-        description=_(u"Contract organization"),
-        vocabulary=u"cs.publiccontracts.ContractOrganizationsVocabulary",
+        title=_("File organization"),
+        description=_("Contract organization"),
+        vocabulary="cs.publiccontracts.ContractOrganizationsVocabulary",
         required=False,
     )
 
     file_body = schema.Choice(
-        title=_(u"File body"),
-        description=_(u"Contract body"),
-        vocabulary=u"cs.publiccontracts.ContractBodiesVocabulary",
+        title=_("File body"),
+        description=_("Contract body"),
+        vocabulary="cs.publiccontracts.ContractBodiesVocabulary",
         required=False,
     )
 
     file_state = schema.Choice(
-        title=_(u"File State"),
-        description=_(u"Contract State"),
-        vocabulary=u"cs.publiccontracts.ContractStatesVocabulary",
+        title=_("File State"),
+        description=_("Contract State"),
+        vocabulary="cs.publiccontracts.ContractStatesVocabulary",
         required=False,
     )
 
     last_date = schema.Datetime(
-        title=_(u"Last Date"),
-        description=_(u"Last date for the submission of tenders"),
+        title=_("Last Date"),
+        description=_("Last date for the submission of tenders"),
         required=False,
     )
 
     textindexer.searchable("file_number")
     info = RichText(
-        title=_(u"info"),
-        description=_(u"Contract information"),
+        title=_("info"),
+        description=_("Contract information"),
         required=False,
     )
 
     widget(dates=DataGridFieldFactory)
     dates = schema.List(
-        title=u"Dates",
+        title="Dates",
         required=False,
-        value_type=DictRow(title=u"Dates", schema=IDatesRowSchema),
+        value_type=DictRow(title="Dates", schema=IDatesRowSchema),
         default=[],
     )
 
@@ -109,7 +110,7 @@ alsoProvides(IContract["file_number"], ILanguageIndependentField)
 alsoProvides(IContract["file_type"], ILanguageIndependentField)
 alsoProvides(IContract["file_procedure"], ILanguageIndependentField)
 alsoProvides(IContract["file_processing"], ILanguageIndependentField)
-#alsoProvides(IContract["file_state"], ILanguageIndependentField)
+# alsoProvides(IContract["file_state"], ILanguageIndependentField)
 alsoProvides(IContract["last_date"], ILanguageIndependentField)
 
 
