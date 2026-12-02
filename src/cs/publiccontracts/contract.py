@@ -175,8 +175,9 @@ class Contract(Container):
             return None
 
     def files(self):
-        files_list = api.content.find(context=self,
-                                      portal_type='File')
+        files_list = api.content.find(
+            context=self, portal_type="File", sort_on="getObjPositionInParent"
+        )
         return [file.getObject() for file in files_list]
 
     def contract_state_index(self):
